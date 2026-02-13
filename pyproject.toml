@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-calculatorx"
+description = "A fully interactive calculator node for ComfyUI with variable inputs and scientific functions"
+version = "1.0.1"
+license = {file = "LICENSE"}
+
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/ryanontheinside/ComfyUI-CalculatorX"
+#  Used by Comfy Registry https://comfyregistry.org
+
+[tool.comfy]
+PublisherId = "ryanontheinside"
+DisplayName = "ComfyUI CalculatorX"
+Icon = "🧮"
