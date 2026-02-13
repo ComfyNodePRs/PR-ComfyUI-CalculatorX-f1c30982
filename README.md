@@ -1,13 +1,13 @@
  # ComfyUI CalculatorX
 
-A fully interactive calculator node for ComfyUI. Build expressions visually using the calculator buttons, connect node inputs as variables, and output the result when the workflow runs.
+A fully interactive calculator node for ComfyUI. You can use it standalone for quick calculations without connecting it to anything, or optionally wire it into your workflow—build expressions visually, connect inputs as variables, and output the result when the workflow runs.
 
 ![Calculator standalone](assets/image.png)
 
 ## Features
 
 - **Basic & Scientific modes** — toggle between standard arithmetic and trig/log/power functions
-- **Variable inputs (A, B, C)** — optional float inputs you can wire from other nodes and reference in expressions
+- **Variable inputs (A, B, C)** — optional float inputs (scalar or list) you can wire from other nodes and reference in expressions; lists enable sine waves and temporal scheduling
 - **Three outputs** — `result_float`, `result_int`, `result_string`
 - **Live preview** — expressions without variables evaluate instantly on `=`; expressions with variables evaluate server-side when queued
 
